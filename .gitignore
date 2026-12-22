@@ -1,0 +1,24 @@
+# Python & Environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# ML / Data / Videos
+*.mp4
+*.mkv
+*.pt
+*.pth
+*.safetensors
+*.onnx
+*.faiss
+chroma_db/
+data/
+models/
+
+# OS & Editor junk
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
